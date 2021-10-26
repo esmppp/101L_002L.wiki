@@ -1,0 +1,3 @@
+![](https://github.com/esmppp/101L_002L/blob/3989ffb1a03abacccc8a9375d8df0c7662a5a11c/Results/Assign%208/Screen%20Shot%202021-10-25%20at%208.22.19%20PM.png)
+![](https://github.com/esmppp/101L_002L/blob/3989ffb1a03abacccc8a9375d8df0c7662a5a11c/Results/Assign%208/Screen%20Shot%202021-10-25%20at%208.22.35%20PM.png)
+![](https://github.com/esmppp/101L_002L/blob/3989ffb1a03abacccc8a9375d8df0c7662a5a11c/Results/Assign%208/Screen%20Shot%202021-10-25%20at%208.22.46%20PM.png)
